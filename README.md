@@ -62,4 +62,13 @@ Combines **Poly Haven CC0 3D Models** (imported via Blender MCP `import_asset`) 
 - `Prop_Headphones`: Custom 3D purple over-ear headphones with plush ear cushions, wavy audio cord, and friendship necklace ring on the bedroom rug.
 - `Prop_Interrogation_Spotlight`: Custom 3D theatrical stage spotlight with ceiling pipe clamp, U-shaped mounting yoke, cooling fins, 4 flared barn-door flaps, and glowing Fresnel lens.
 
+## 6. Social Sharing (`og_preview.png`), Original Source Artifact & Published Case Study
+- **1200×630 Open Graph & Twitter Card Preview (`public/og_preview.png`)**: Dedicated raster social preview card pairing the 3D stylized cast & cosmic Saturn renders with Ella's 8-panel comic strip, wired into `index.html` and `public/index.html` with full `<meta name="description">`, `<link rel="canonical">`, Open Graph (`og:type`, `og:url`, `og:title`, `og:description`, `og:image`, `og:image:width="1200"`, `og:image:height="630"`), and `twitter:card="summary_large_image"` tags.
+- **Original Pencil Source Drawing (`public/ellas_original_pencil_drawing.jpg`)**: Right-side-up (`1000×744`) preservation of Ella's original 8-panel hand-drawn pencil comic strip on paper.
+- **Verified Live Production Entrypoints (`ww2.winwinhost.com`)**:
+  - Primary standalone premiere: `https://winwinhost.com/ella.html`
+  - Direct directory index: `https://winwinhost.com/forensics-hunt/index.html`
+  - Companion showcase (`robertscreations.com`): `https://robertscreations.com/forensics-hunt/index.html`
+- **Published Engineering & Studio Case Study**: [From Hand-Drawn Comic to 3D WebGL Movie in One Session](https://webdesigner.la/from-crayon-comic-to-3d-webgl-movie-blender-mcp-case-study) (analyzing the 10 studio/engineering disciplines and ~563 man-hours compressed into one session, featuring Ella's original pencil drawing as Figure 1).
+
 
